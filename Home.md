@@ -7,5 +7,17 @@ I recently forked a [boilerplate web app](https://github.com/jh3y/gulp-boilerpla
 > **master** - merge all branches  
 > **babel** - add ES6+ support  
 > **styles** - add [Sass](https://sass-lang.com/) (CSS preprocessor) and [Bootstrap 4 CSS](https://getbootstrap.com/docs/4.0/getting-started/theming/#importing) using built-in Sass variable 
-> **scripts** - add: [VueJS](https://vuejs.org/) ("The Progressive JavaScript Framework") and [Bootstrap 4 Javascript](https://getbootstrap.com/docs/4.2/getting-started/javascript/) 
+> **scripts** - add: [VueJS](https://vuejs.org/) ("The Progressive JavaScript Framework") and [Bootstrap 4 Javascript](https://getbootstrap.com/docs/4.2/getting-started/javascript/)  
 > **upandrunning** - add: Live reload, etc. (future)  
+
+### Sources
+
+[Gulp 4 API documentation](https://gulpjs.org/API.html)
+
+[Gulp 4 "quick start" tutorial](https://gulpjs.com/docs/en/getting-started/quick-start) 
+
+[The Complete-ish Guide to Upgrading to Gulp 4](https://www.joezimjs.com/javascript/complete-guide-upgrading-gulp-4/)
+
+[Switching to Gulp 4](https://www.webstoemp.com/blog/switching-to-gulp4/)
+
+[Gulp 4.0 Upgrade Guide](https://zzz.buzz/2016/11/19/gulp-4-0-upgrade-guide/)
