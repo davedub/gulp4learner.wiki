@@ -65,7 +65,7 @@ HTTP Server Started
 [12:16:41] Did you forget to signal async completion?
 ```
 
-Gulp uses [various ways to normalize the asynchonicity](https://gulpjs.com/docs/en/getting-started/async-completion) of Node libraries but if it cannot find one, it throws this error. For present purposes, and to keep things simple, use the not-so-arbitrarily named callback function named `done()` to [tell Gulp that the task is done](https://stackoverflow.com/questions/29694425/what-does-gulp-done-method-do): "Your task function can "accept a callback" function parameter (often this function parameter is named done). Executing that done function tells Gulp 'a hint to tell it when the task is done'."
+Gulp uses [various ways to normalize the asynchonicity](https://gulpjs.com/docs/en/getting-started/async-completion) of Node libraries but if it cannot find one, it throws this error. For present purposes, and to keep things simple, use the not-so-arbitrarily named callback function named `done()`. This [tells Gulp its task is done](https://stackoverflow.com/questions/29694425/what-does-gulp-done-method-do).
 
 ### Sources
 
