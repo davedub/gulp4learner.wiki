@@ -39,9 +39,17 @@ After some trial and error, I found these node modules to be required to get thi
     "vue-router": "^3.0.2",
     "vue-template-compiler": "^2.5.22",
 ```
+The changes to Babel and the addition of Webpack 4 caused some error messages that I did not fully understand but when in doubt, try this too:
 
+```
+$ rm -rf node_modules/
+$ npm cache clean
+$ npm install
+``` 
 
 
 #### Sources
 
 [A Short and Simple Guide to Babel](https://flaviocopes.com/babel/)
+
+[Getting started with Vue, Webpack 4 & Babel 7](https://itnext.io/getting-started-with-vue-webpack-4-babel-edd3e577421e)
