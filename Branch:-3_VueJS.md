@@ -26,6 +26,13 @@ As noted in the "Short and Simple Guide" article:
 
 [Webpack-dev-server](https://www.npmjs.com/package/webpack-dev-server) lets you take the bundled code and run it in a dev server, but of course, it requires adding Webpack 4. Like Babel, using Webpack means installing multiple node modules; in this case, webpack, webpack-dev-server and webpack-stream. 
 
+The changes to Babel and the addition of Webpack 4 caused some error messages I did not fully understand. Failing all else, I did this at least once and it seemed to help😉:
+
+```
+$ rm -rf node_modules/
+$ npm cache clean
+$ npm install
+``` 
 ### Adding VueJS
 
 After some trial and error, I found these node modules to be required to get this working:
@@ -39,14 +46,6 @@ After some trial and error, I found these node modules to be required to get thi
     "vue-router": "^3.0.2",
     "vue-template-compiler": "^2.5.22",
 ```
-The changes to Babel and the addition of Webpack 4 caused some error messages that I did not fully understand but when in doubt, try this too:
-
-```
-$ rm -rf node_modules/
-$ npm cache clean
-$ npm install
-``` 
-
 
 #### Sources
 
