@@ -1,16 +1,6 @@
-## Project branches
+## The *styles* branch
 
-This project is designed to walk through a Gulp 4-VueJS-Sass project through a series of branches.
-
-> **master** - merge all branches  
-> **babel** - ES6+ support  
-> **styles** - [Sass](https://sass-lang.com/) (CSS preprocessor) and [Bootstrap 4 CSS](https://getbootstrap.com/docs/4.0/getting-started/theming/#importing)  
-> **vuejs** - [VueJS](https://vuejs.org/) and [Bootstrap 4 Javascript](https://getbootstrap.com/docs/4.2/getting-started/javascript/)  
-> **devapp** - Dev server with live reloading using [Webpack-dev-server](https://www.npmjs.com/package/webpack-dev-server) (future)
-
-### This branch: styles
-
-Add a [Sass module for a Gulp project](https://www.npmjs.com/package/gulp-sass) so that a Gulp task can ingest a .scss source file and emit from it the contents of a .css distribution file. 
+Start by adding a [Sass module for a Gulp project](https://www.npmjs.com/package/gulp-sass) so that a Gulp task can ingest a .scss source file and emit from it the contents of a .css distribution file. 
 
 ```
 $ npm install node-sass gulp-sass --save-dev
