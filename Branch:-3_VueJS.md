@@ -2,7 +2,7 @@
 
 ### Upgrading to Babel 7
 
-The Babel branch installed Babel 6 but to use Webpack 4, I wanted to switch to the current stable release, [Babel 7](https://babeljs.io/blog/2018/08/27/7.0.0). Babel modules are version-dependent so making the switch will throw errors like this one if not all are aligned:
+The *babel* branch installed Babel 6 but to use Webpack 4, let's switch to [Babel 7](https://babeljs.io/blog/2018/08/27/7.0.0), as that is now the current stable release. Babel modules are version-dependent so making the switch will throw errors like this one if not all are aligned:
 
 ```
 Error: Requires Babel "^7.0.0-0", but was loaded with "6.26.3". If you are sure you have a compatible version of @babel/core, it is likely that something in your build process is loading the wrong version. 
