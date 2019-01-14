@@ -2,6 +2,10 @@
 
 This project was conceived of as a way to explore how best to use Gulp 4, which is now [the default version](https://medium.com/gulpjs/version-4-now-default-92c6cd4beb45). As a task runner, Gulp is [useful](https://vuejsfeed.com/blog/webpack-vs-gulp-a-comparison) as a "toolkit for automating painful or time-consuming tasks in your development workflow."
 
+## Note
+
+The *master* branch merges all subsequent branches. The notes below relate to the steps followed to create master before any subsequent branches were created.
+
 ### Initial commit
 
 Install Gulp 4 globally
