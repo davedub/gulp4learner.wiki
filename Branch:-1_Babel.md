@@ -1,14 +1,4 @@
-## Project branches
-
-This project is designed to walk through a Gulp 4-VueJS-Sass project through a series of branches.
-
-> **master** - merge all branches  
-> **babel** - ES6+ support  
-> **styles** - [Sass](https://sass-lang.com/) (CSS preprocessor) and [Bootstrap 4 CSS](https://getbootstrap.com/docs/4.0/getting-started/theming/#importing)  
-> **vuejs** - [VueJS](https://vuejs.org/) and [Bootstrap 4 Javascript](https://getbootstrap.com/docs/4.2/getting-started/javascript/)  
-> **devapp** - Dev server with live reloading using [Webpack-dev-server](https://www.npmjs.com/package/webpack-dev-server) (future)
-
-### This branch: babel
+### The *babel* branch
 
 To write the gulpfile in es6, and thus use the import command rather than require(), let's add [Babel](https://babeljs.io) to the project. As noted in [its docs](https://babeljs.io/docs/en/), "Babel is a toolchain that is mainly used to convert ECMAScript 2015+ code into a backwards compatible version of JavaScript in current and older browsers or environments." 
 
