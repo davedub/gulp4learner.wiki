@@ -1,6 +1,4 @@
-## Overview
-
-Creating this project with Vue.js may seem unnecessary as [Vue CLI 3](https://cli.vuejs.org) is already a great way to start a new Vue.js development project. But because it all comes pre-packaged, Vue CLI 3 is not that easy to use if you want to introduce other major elements, such as Bootstrap 4 and Gulp 4. Unsurprisingly, adding them to this project created some complexities.
+## The *vuejs* branch
 
 ### Upgrading to Babel 7
 
