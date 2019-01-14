@@ -34,7 +34,7 @@ At this point, the Gulp function simply ingests and outputs --
 		}))
 ```
 
-Now we can add Bootstrap 4. We do this via Gulp rather than by linking to ["straight up CSS"](https://coursetro.com/posts/design/72/Installing-Bootstrap-4-Tutorial) - which is what you would get by using a CDN - so that we can easily customize. Rather than customize with Sass files, however, we will use [Stylus](http://stylus-lang.com/) because there is a recent (as of December 2018) [node module port for Bootstrap 4](https://www.npmjs.com/package/bootstrap-4-stylus) that dispenses with the need to add other packages (JQuery, Popper, Tether) separately.
+Now we can add Bootstrap 4. We do this via Gulp rather than by linking to ["straight up CSS"](https://coursetro.com/posts/design/72/Installing-Bootstrap-4-Tutorial) - which is what you would get by using a CDN - so that we can easily customize. Rather than customize with Sass files, however, we will use [Stylus](http://stylus-lang.com/) because it has a recent (Dec-2018) [port for Bootstrap 4](https://www.npmjs.com/package/bootstrap-4-stylus) that dispenses with the need to add other packages (JQuery, Popper, Tether) separately.
 
 1. import the module to `/build-tasks/styles.js`: 
 
