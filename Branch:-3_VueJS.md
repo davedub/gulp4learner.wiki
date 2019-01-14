@@ -10,7 +10,7 @@ Error: Requires Babel "^7.0.0-0", but was loaded with "6.26.3". If you are sure 
 
 To fix this, I ran [babel-upgrade](https://github.com/babel/babel-upgrade) which fixed both the `.babelrc` file and aligned the required Babel 7 module dependencies. Also, to run Babel and Gulp in the same project, install `gulp-babel ^8.0.0`.
 
-### Adding Webpack
+### Adding Webpack 4
 
 As noted in the "Short and Simple Guide" article:
 
