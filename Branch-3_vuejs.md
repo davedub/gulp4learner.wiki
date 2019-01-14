@@ -1,5 +1,3 @@
-## The *vuejs* branch
-
 ### Upgrading to Babel 7
 
 The *babel* branch installed Babel 6 but to use Webpack 4, let's switch to [Babel 7](https://babeljs.io/blog/2018/08/27/7.0.0), as that is now the current stable release. Babel modules are version-dependent so making the switch will throw errors like this one if not all are aligned:
