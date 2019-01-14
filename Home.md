@@ -4,7 +4,7 @@ This wiki will describe how this project progresses from branch to branch:
 > **babel** - Babel 6 for ES6+ support  
 > **styles** - [Sass](https://sass-lang.com/) and [Bootstrap 4](https://getbootstrap.com/docs/4.0/getting-started/theming/#importing)  
 > **vuejs** - [VueJS](https://vuejs.org/)  
-> **devapp** - Dev server using [Webpack-dev-server](https://www.npmjs.com/package/webpack-dev-server) (future)
+> *webapp** - Dev server using [Webpack-dev-server](https://www.npmjs.com/package/webpack-dev-server) (future)
 
 ### Sources
 
