@@ -1,4 +1,4 @@
-This wiki will describe how this project progresses from branch to branch:
+This wiki describes how this project progresses from branch to branch:
 
 > *master* - merge all branches  
 > *babel* - Babel 6 for ES6+ support  
